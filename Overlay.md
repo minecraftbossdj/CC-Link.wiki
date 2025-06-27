@@ -1,0 +1,59 @@
+# Overlay "API"
+
+The link.getOverlay() will give you a table full of the functions listed down below.
+
+All "Keys" are for updating the element later so you dont need to clear the element every time.
+
+Do note that the x and y aren't exactly related to your resolution, so x=1920 y=1080 will not put it in the corner, it will put it like much much further outside of the screen. It does change depending on your resolution though.
+
+
+## addOrUpdateTextElement(String key, String newText, int newX, int newY, int newColor, float scale)
+Adds text on the screen, you can also scale it.
+
+ex: addOrUpdateTextElement("simpletext","hello!",1,1,0xFF0000,1)
+
+## removeTextElement(String key)
+Removes the text element related to the key.
+
+## addOrUpdateRightboundTextElement(String key, String newText, int newX, int newY, int newColor, float scale)
+Same as the normal text, just rightbound. Adds a rightbound text on the screen, you can also scale it.
+
+ex: addOrUpdateTextElement("simplerighttext","hello! but right",1,1,0x00FF00,1)
+
+## removeRightboundTextElement(String key)
+This will remove the rightbound text element related to the key.
+
+## addOrUpdateRectElement(int x1, int y1, int x2, int y2, int color, int transparency
+Adds a rectangle element, I'm not fully sure how transparency works, it's either 0 to 1 or 0 to 10
+
+ex: addOrUpdateRectElement(1,1,50,50,0xFFFFFF,1)
+
+## removeRightboundTextElement(String key)
+Removes a rectangle element related to the key.
+
+## addOrUpdateItemElement(String key, String itemId, int x, int y)
+Adds a item display to your screen.
+
+ex: addOrUpdateItemElement("dirt","minecraft:dirt",1,1)
+
+## removeRightboundTextElement(String key)
+Removes a item element related to the key.
+
+## clearText()
+Clears all text elements.
+
+## clearRightboundText()
+Clears all rightbound text elements.
+
+## clearRect()
+Clears all rectangle elements.
+
+## clearItem()
+Clears all item elements
+
+## clearAll()
+Clears every element, canvas reset.
+
+
+
+I will update the wiki if some of the examples aren't correct.
