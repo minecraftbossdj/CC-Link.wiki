@@ -23,7 +23,7 @@ ex: addOrUpdateTextElement("simplerighttext","hello! but right",1,1,0x00FF00,1)
 ## removeRightboundTextElement(String key)
 This will remove the rightbound text element related to the key.
 
-## addOrUpdateRectElement(int x1, int y1, int x2, int y2, int color, int transparency
+## addOrUpdateRectElement(String key, int x1, int y1, int x2, int y2, int color, int transparency
 Adds a rectangle element, I'm not fully sure how transparency works, it's either 0 to 1 or 0 to 10
 
 ex: addOrUpdateRectElement(1,1,50,50,0xFFFFFF,1)
