@@ -6,11 +6,13 @@ All "Keys" are for updating the element later so you dont need to clear the elem
 
 Do note that the x and y aren't exactly related to your resolution, so x=1920 y=1080 will not put it in the corner, it will put it like much much further outside of the screen. It does change depending on your resolution though.
 
+
 For text, the max is
 
 3440x1440 - 852x352 
 
 1920x1080 - 472x262
+
 
 
 For Rectangle: 
@@ -20,11 +22,14 @@ For Rectangle:
 1920x1080 - 480x270
 
 
+
 For Item:
 
 3440x1440 - 844x344 
 
 1920x1080 - 464x254
+
+
 
 this WILL be different for yours if you have a different resolution.
 
