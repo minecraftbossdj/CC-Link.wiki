@@ -4,7 +4,7 @@
 Returns a table full of overlay functions, more about this in the [Overlay](https://github.com/minecraftbossdj/CC-Link/wiki/Overlay) tab.
 
 ## link.getInfo()
-Returns information about the player, such as username, position, dimension, health, hunger, etc.
+Returns information about the player, such as username, dimension, health, hunger, etc. Position is only returned if you have the integrated core.
 
 ## link.swingMainHand()
 yeah this uh doesn't work at all, idk why, it's suppose to, but it just doesn't
