@@ -1,7 +1,7 @@
 # Link API
 
 ## link.getOverlay()
-Returns a table full of overlay functions, more about this in the [Overlay](https://github.com/minecraftbossdj/CC-Link/wiki/Overlay) tab.
+Returns a table full of overlay functions, more about this in the [Overlay](https://github.com/minecraftbossdj/CC-Link/wiki/Overlay) tab. DO NOTE YOU NEED TO HAVE IT AS A VARIABLE OR send() WILL NOT WORK. (example: overlay = link.getOverlay())
 
 ## link.getInfo()
 Returns information about the player, such as username, dimension, health, hunger, etc. Position is only returned if you have the integrated core.
