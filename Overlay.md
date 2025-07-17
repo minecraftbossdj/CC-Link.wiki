@@ -30,6 +30,8 @@ these are all for fullscreen.
 
 this WILL be different for yours if you have a different resolution. 
 
+NOTE: After the v4 update, im not sure if the resolutions are still correct, since i rewrote the entire system.
+
 
 
 
