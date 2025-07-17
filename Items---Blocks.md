@@ -20,4 +20,4 @@ Item used to view the Link Turtle's computer screen.
 # Creative Only Items
 
 ## Link Core (Command)
-Exactly like the link core, but has the command computer functions.
+Exactly like the link core, but has Command Computer functions.
