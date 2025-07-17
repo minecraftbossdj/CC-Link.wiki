@@ -65,7 +65,7 @@ Adds a item display to your screen.
 
 ex: addOrUpdateItemElement("dirt","minecraft:dirt",1,1)
 
-## removeRightboundTextElement(String key)
+## removeItemElement(String key)
 Removes a item element related to the key.
 
 ## clearText()
@@ -82,6 +82,9 @@ Clears all item elements
 
 ## clearAll()
 Clears every element, canvas reset.
+
+## send()
+Sends the packet to update your hud, this is needed everytime you want to update your hud.
 
 
 
