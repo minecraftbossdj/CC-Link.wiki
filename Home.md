@@ -10,7 +10,7 @@ This will be your main source of information about the link API!
 
 Q: will this ever be ported to fabric, or other minecraft versions?
 
-A: Other minecraft versions? i'm not sure ngl, as for fabric, why? there's already plethora for fabric that's like 100x better then this mod (there's also ports for plethora to work with 1.115.1+ i'm pretty sure), but if you REALLY want fabric, id recommend checking out [Kilt](https://modrinth.com/mod/kilt). It's still buggy, but i haven't really found any REALLY broken bugs with CCLink and it. As for offical port? no, I'm not making one.
+A: Other minecraft versions? i'm not sure ngl, as for fabric, why? there's already plethora for fabric that's like 100x better then this mod (there's also [port](https://modrinth.com/mod/re-plethora/versions)(s) for plethora to work with 1.115.1+ i'm pretty sure), but if you REALLY want fabric, id recommend checking out [Kilt](https://modrinth.com/mod/kilt). It's still buggy, but i haven't really found any REALLY broken bugs with CCLink and it. As for offical port? no, I'm not making one.
 
 
 # How To
