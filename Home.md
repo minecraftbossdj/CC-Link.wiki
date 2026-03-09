@@ -12,7 +12,7 @@ This will be your main source of information about the link API!
 
 Q: will this ever be ported to fabric, or other minecraft versions?
 
-A: Other minecraft versions?only 1.21.1 and 1.20.1 for the time being, as for fabric? only in 1.21.1, if you WANT to use cclink in 1.20.1 fabric, id recommend checking out [Kilt](https://modrinth.com/mod/kilt). It's still buggy, but i haven't really found any REALLY broken bugs with CCLink and it. As for offical port? (for 1.20.1) no, I'm not making one.
+A: Other minecraft versions? Only 1.21.1 and 1.20.1 for the time being, as for fabric? only in 1.21.1, if you WANT to use cclink in 1.20.1 fabric, id recommend checking out [Kilt](https://modrinth.com/mod/kilt). It's still buggy, but i haven't really found any REALLY broken bugs with CCLink and it. As for offical port? (for 1.20.1) no, I'm not making one.
 
 # How To
 ## How do I use Link Core?
